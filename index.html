@@ -1,0 +1,115 @@
+<!-- crea un fronted entero para una panaderia que usa backend tipo crud que llevara los siguientes elementos: id nombre descripcion categoria precio y stock imagen!¡Claro! A continuación te presento un ejemplo de un frontend completo para una panadería que utilizaun backend tipo CRUD (Crear, Leer, Actualizar, Eliminar) con los elementos que mencionaste: id, nombre, descripción, categoría, precio, stock e imagen. Este ejemplo está hecho en HTML, CSS y JavaScript.-->
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería CRUD</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="panaderia.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Panadería CRUD</h1>
+    </header>
+
+    <main>
+        <section id="form-section">
+            <h2>Agregar/Actualizar Producto</h2>
+            <form id="product-form">
+                <input type="hidden" id="product-id">
+                <label for="product-name">Nombre:</label>
+                <input type="text" id="product-name" required>
+
+                <label for="product-description">Descripción:</label>
+                <textarea id="product-description" required></textarea>
+
+                <label for="product-category">Categoría:</label>
+                <input type="text" id="product-category" required>
+
+                <label for="product-price">Precio:</label>
+                <input type="number" id="product-price" required>
+
+                <label for="product-stock">Stock:</label>
+                <input type="number" id="product-stock" required>
+
+                <label for="product-image">Imagen URL:</label>
+                <input type="url" id="product-image" required>
+
+                <button type="submit">Guardar Producto</button>
+            </form>
+        </section>
+
+        <section id="products-section">
+            <h2>Lista de Productos</h2>
+            <table id="products-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Descripción</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Imagen</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="products-tbody">
+                     Los productos se cargarán aquí dinámicamente 
+                </tbody>
+            </table>
+        </section>
+
+        <section id="client-form-section">
+            <h2>Agregar/Actualizar Cliente</h2>
+            <form id="client-form">
+                <input type="hidden" id="client-id">
+                <label for="client-nombres">Nombres:</label>
+                <input type="text" id="client-nombres" required>
+
+                <label for="client-apellidos">Apellidos:</label>
+                <input type="text" id="client-apellidos" required>
+
+                <label for="client-email">Email:</label>
+                <input type="email" id="client-email" required>
+
+                <label for="client-telefono">Teléfono:</label>
+                <input type="text" id="client-telefono">
+
+                <label for="client-foto">Foto de perfil (URL):</label>
+                <input type="url" id="client-foto">
+
+                <label for="client-activo">Cliente activo:</label>
+                <input type="checkbox" id="client-activo" checked>
+
+                <button type="submit">Guardar Cliente</button>
+            </form>
+        </section>
+
+        <section id="clients-section">
+            <h2>Lista de Clientes</h2>
+            <table id="clients-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Email</th>
+                        <th>Teléfono</th>
+                        <th>Foto</th>
+                        <th>Activo</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="clients-tbody">
+                     Los clientes se cargarán aquí dinámicamente 
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2024 Panadería CRUD
+    </footer>
+</html>

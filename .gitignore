@@ -1,0 +1,24 @@
+# Entornos virtuales de Python
+venv/
+env/
+*/venv/
+*/*/venv/
+
+# Cache de Python
+__pycache__/
+*/__pycache__/
+*.pyc
+
+# Base de datos local (se crea sola al arrancar el backend)
+panaderia.db
+
+# Node.js (por si se usa el experimento con Express)
+node_modules/
+package-lock.json
+
+# Archivos de entorno con datos sensibles (si los llegas a usar)
+.env
+
+# Archivos del sistema/editor
+.DS_Store
+.vscode/
